@@ -7,7 +7,5 @@ city: Southborough
 street: London Road
 housenumber: "64"
 phone: ""
-opening_hours: '• Monday: 11:00 AM – 6:00 PM • Tuesday: Closed (or varying) • Wednesday
-    – Friday: 11:00 AM – 6:00 PM • Saturday: 10:00 AM – 4:00 PM • Sunday: 10:30 AM
-    – 4:30 PM'
+opening_hours: Mo,We-Fr 11:00-18:00; Tu off "or varying"; Sa 10:00-16:00; Su 10:30-16:30
 website: https://www.instagram.com/paradise.collectables?utm_source=ig_web_button_share_sheet&dlrf=ZDNlZDc0MzIxNw==

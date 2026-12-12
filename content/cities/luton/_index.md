@@ -1,6 +1,6 @@
 ---
 title: Luton
 url: /luton/
-latitude: 51.862
-longitude: -0.455
+latitude: 51.851
+longitude: -0.425
 ---

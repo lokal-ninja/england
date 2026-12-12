@@ -1,6 +1,6 @@
 ---
 title: Kirkby
 url: /kirkby/
-latitude: 53.475
-longitude: -2.866
+latitude: 53.479
+longitude: -2.857
 ---

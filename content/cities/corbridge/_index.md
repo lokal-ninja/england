@@ -1,6 +1,6 @@
 ---
 title: Corbridge
 url: /corbridge/
-latitude: 54.975
-longitude: -2.02
+latitude: 54.974
+longitude: -2.018
 ---

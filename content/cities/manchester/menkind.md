@@ -1,5 +1,5 @@
 ---
-title: "MenKind"
+title: "Menkind"
 url: /manchester/menkind/
-shop: electronics
+shop: gift
 ---

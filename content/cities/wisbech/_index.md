@@ -1,6 +1,6 @@
 ---
 title: Wisbech
 url: /wisbech/
-latitude: 52.642
-longitude: 0.208
+latitude: 52.647
+longitude: 0.139
 ---

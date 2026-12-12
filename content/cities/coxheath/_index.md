@@ -2,5 +2,5 @@
 title: Coxheath
 url: /coxheath/
 latitude: 51.233
-longitude: 0.495
+longitude: 0.494
 ---

@@ -1,6 +1,6 @@
 ---
 title: Sleaford
 url: /sleaford/
-latitude: 53.045
-longitude: -0.386
+latitude: 52.998
+longitude: -0.41
 ---

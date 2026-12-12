@@ -1,5 +1,5 @@
 ---
-title: "Papo'S Bagels"
+title: "Papo's Bagels"
 url: /london/papos-bagels/
 shop: bakery
 ---

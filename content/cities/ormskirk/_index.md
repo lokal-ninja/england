@@ -1,6 +1,6 @@
 ---
 title: Ormskirk
 url: /ormskirk/
-latitude: 53.567
-longitude: -2.883
+latitude: 53.566
+longitude: -2.873
 ---

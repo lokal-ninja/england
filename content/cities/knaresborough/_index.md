@@ -1,6 +1,6 @@
 ---
 title: Knaresborough
 url: /knaresborough/
-latitude: 54.013
-longitude: -1.468
+latitude: 54.014
+longitude: -1.464
 ---

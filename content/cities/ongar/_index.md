@@ -1,6 +1,6 @@
 ---
 title: Ongar
 url: /ongar/
-latitude: 51.715
-longitude: 0.245
+latitude: 51.707
+longitude: 0.244
 ---

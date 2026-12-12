@@ -1,6 +1,6 @@
 ---
 title: Blaby
 url: /blaby/
-latitude: 52.575
-longitude: -1.163
+latitude: 52.576
+longitude: -1.164
 ---
