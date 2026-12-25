@@ -1,5 +1,5 @@
 ---
-title: "Carters Domestic Appliances"
+title: "Carter's Domestic Appliances"
 url: /brighton/carters-domestic-appliances/
-shop: appliance
+shop: electronics
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Baltic supermarket"
+title: "Baltic Supermarket"
 url: /crawley/baltic-supermarket/
 shop: convenience
 ---

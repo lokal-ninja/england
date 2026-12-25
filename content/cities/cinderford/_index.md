@@ -1,6 +1,6 @@
 ---
 title: Cinderford
 url: /cinderford/
-latitude: 51.824
-longitude: -2.5
+latitude: 51.819
+longitude: -2.481
 ---

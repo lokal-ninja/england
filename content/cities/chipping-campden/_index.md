@@ -1,6 +1,6 @@
 ---
 title: Chipping Campden
 url: /chipping-campden/
-latitude: 52.05
-longitude: -1.783
+latitude: 52.091
+longitude: -1.766
 ---

@@ -5,7 +5,7 @@ longitude: -1.25351
 postcode: PO14 4QL
 city: Fareham
 street: Southampton Road
-housenumber: 172,174
+housenumber: "172"
 phone: ""
 opening_hours: ""
 website: ""

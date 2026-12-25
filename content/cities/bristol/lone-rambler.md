@@ -1,5 +1,5 @@
 ---
 title: "Lone Rambler"
 url: /bristol/lone-rambler/
-shop: bag
+shop: clothes
 ---

@@ -1,6 +1,6 @@
 ---
 title: Lydney
 url: /lydney/
-latitude: 51.727
-longitude: -2.529
+latitude: 51.766
+longitude: -2.556
 ---

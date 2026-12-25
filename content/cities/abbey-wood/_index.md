@@ -1,6 +1,6 @@
 ---
 title: Abbey Wood
 url: /abbey-wood/
-latitude: 51.492
-longitude: 0.121
+latitude: 51.493
+longitude: 0.12
 ---
